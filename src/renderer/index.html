@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" data-color-mode="light" data-light-theme="light" data-dark-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self'; img-src 'self' local: https: http:; media-src local: https:; base-uri 'none'; form-action 'none'">
+<title>MD Reader</title>
+<link rel="stylesheet" href="github.css">
+<link rel="stylesheet" href="palettes.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header id="top"></header>
+<div id="layout">
+  <aside id="side" aria-label="Files"></aside>
+  <div id="resizer"></div>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="find" hidden></div>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "File": "Dosya", "Edit": "Düzen", "Go": "Git", "View": "Görünüm",
+  "Open file…": "Dosya aç…", "Open folder…": "Klasör aç…", "New window": "Yeni pencere", "Export as PDF…": "PDF olarak dışa aktar…", "Print…": "Yazdır…",
+  "Settings…": "Ayarlar…", "Settings": "Ayarlar", "Close window": "Pencereyi kapat", "Quit": "Çık", "Copy": "Kopyala", "Paste": "Yapıştır", "Select all": "Tümünü seç",
+  "Find…": "Bul…", "Back": "Geri", "Forward": "İleri", "Go to file": "Dosyaya git", "Reload": "Yenile", "Toggle file tree": "Dosya ağacını aç/kapat",
+  "Toggle outline": "Ana hatları aç/kapat", "Toggle preview / code": "Önizleme / kod arasında geç", "Zoom in": "Yakınlaştır", "Zoom out": "Uzaklaştır", "Reset zoom": "Yakınlaştırmayı sıfırla",
+  "Toggle full screen": "Tam ekran", "Developer tools": "Geliştirici araçları", "Copy link address": "Bağlantı adresini kopyala", "Copy image": "Görseli kopyala", "All files": "Tüm dosyalar",
+  "File not found": "Dosya bulunamadı", "Menu": "Menü", "Appearance": "Görünüm", "Sync with system": "Sistemle eşitle", "Light": "Açık", "Dark": "Koyu", "Light themes": "Açık temalar", "Dark themes": "Koyu temalar",
+  "Light default": "Açık varsayılan", "Light high contrast": "Açık yüksek karşıtlık", "Light Protanopia & Deuteranopia": "Açık Protanopi ve Döteranopi", "Light Tritanopia": "Açık Tritanopi",
+  "Dark default": "Koyu varsayılan", "Soft dark": "Yumuşak koyu", "Dark high contrast": "Koyu yüksek karşıtlık", "Dark Protanopia & Deuteranopia": "Koyu Protanopi ve Döteranopi", "Dark Tritanopia": "Koyu Tritanopi",
+  "Sepia": "Sepya", "Mint": "Nane", "Nord": "Nord", "Dracula": "Dracula", "Midnight": "Gece mavisi",
+  "Theme mode": "Tema modu", "Used when the system is light.": "Sistem açık moddayken kullanılır.", "Used when the system is dark.": "Sistem koyu moddayken kullanılır.",
+  "Language": "Dil", "System language": "Sistem dili", "Find in page": "Sayfada bul", "Show in file manager": "Dosya yöneticisinde göster",
+  "Files": "Dosyalar", "Collapse file tree": "Dosya ağacını daralt", "Expand file tree": "Dosya ağacını genişlet", "Current branch": "Geçerli dal", "No matches found": "Eşleşme bulunamadı",
+  "Name": "Ad", "Last modified": "Son değişiklik", "now": "şimdi", "Preview": "Önizleme", "Code": "Kod", "Raw": "Ham", "File view": "Dosya görünümü",
+  "{0} lines ({1} loc)": "{0} satır ({1} dolu)", "Bytes": "Bayt", "View raw file": "Ham dosyayı görüntüle", "Copy raw file": "Ham dosyayı kopyala", "Download raw file": "Ham dosyayı indir",
+  "This file can’t be shown here: it is binary or too large.": "Bu dosya burada gösterilemiyor: ikili dosya ya da çok büyük.",
+  "Outline": "Ana hatlar", "Close": "Kapat", "No headings": "Başlık yok", "Filter headings": "Başlıkları filtrele", "Previous": "Önceki", "Next": "Sonraki", "PDF saved": "PDF kaydedildi",
+  "Open a Markdown file": "Bir Markdown dosyası aç", "Drop a file or folder here, or choose one.": "Buraya bir dosya veya klasör bırak ya da seç.", "Open file": "Dosya aç", "Open folder": "Klasör aç", "Recent": "Son açılanlar",
+  "Drop to open": "Açmak için bırak", "Unable to render rich display": "Diyagram çizilemedi"
+}
